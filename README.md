@@ -1,5 +1,7 @@
 # 野生 AI 雷达 · 开源创意工作台与跨项目通用 Skill 宝库
 
+> 🧭 更多项目与动态见 [个人主页](https://github.com/sxy3481841323-ship-it) · [🧰 agent-skills (138 项共享技能)](https://github.com/sxy3481841323-ship-it/agent-skills) · [🐶 布鲁斯 3D](https://www.brucehappinessclub.top)
+
 在线网页地址：**[https://sxy3481841323-ship-it.github.io/ai-pulse-radar/](https://sxy3481841323-ship-it.github.io/ai-pulse-radar/)**
 
 这个仓库**并不是「野生 AI 雷达」这一个网页的一次性专用代码库**，它同时承担 **两个核心角色**：
