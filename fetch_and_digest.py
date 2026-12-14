@@ -846,15 +846,43 @@ def load_classics_with_inline_html():
     return classics
 
 
+def sanitize_http_url(raw):
+    if not raw or not isinstance(raw, str):
+        return ""
+    s = raw.strip()
+    if s.startswith("http://") or s.startswith("https://"):
+        return s
+    return ""
+
+
+def validate_feed_payload(feed):
+    if not isinstance(feed, dict):
+        raise ValueError("feed payload must be a dict")
+    for key in ("community", "releases", "projects"):
+        items = feed.get(key)
+        if items is not None and isinstance(items, list):
+            for it in items:
+                if isinstance(it, dict):
+                    it["url"] = sanitize_http_url(it.get("url", ""))
+                    if "discuss_url" in it:
+                        it["discuss_url"] = sanitize_http_url(it.get("discuss_url", ""))
+    return feed
+
+
 def write_feed(feed):
+    validate_feed_payload(feed)
     os.makedirs(DATA_DIR, exist_ok=True)
-    with open(FEED_JSON, "w", encoding="utf-8") as f:
+    tmp_json = FEED_JSON + ".tmp"
+    with open(tmp_json, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=1)
     classics = load_classics_with_inline_html()
     bundle = dict(feed, classics=classics)
-    with open(FEED_JS, "w", encoding="utf-8") as f:
+    tmp_js = FEED_JS + ".tmp"
+    with open(tmp_js, "w", encoding="utf-8") as f:
         f.write("// 自动生成，请勿手改。内联包含实盘 HTML 源码以确保离线/全屏 100% 可用\n")
         f.write("window.RADAR = " + json.dumps(bundle, ensure_ascii=False) + ";\n")
+    os.replace(tmp_json, FEED_JSON)
+    os.replace(tmp_js, FEED_JS)
 
 
 def main():

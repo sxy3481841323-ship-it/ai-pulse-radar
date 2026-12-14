@@ -407,10 +407,20 @@
                 fmtDate(it.published_at)
               )}</span>
             </div>
+function safeHttpUrl(raw) {
+  if (!raw || typeof raw !== "string") return "";
+  try {
+    const u = new URL(raw.trim());
+    return u.protocol === "http:" || u.protocol === "https:" ? u.href : "";
+  } catch (_) {
+    return "";
+  }
+}
+
             <h4 class="news-title">
-              <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(
-          it.title_zh || it.title
-        )}</a>
+              ${safeHttpUrl(it.url)
+                ? `<a href="${esc(safeHttpUrl(it.url))}" target="_blank" rel="noopener noreferrer">${esc(it.title_zh || it.title)}</a>`
+                : `<span>${esc(it.title_zh || it.title)}</span>`}
             </h4>
             <div class="value-one-liner">
               <strong>💡 一句话价值：</strong>${esc(it.why)}
@@ -419,15 +429,19 @@
               <span>${(it.tags || []).map((t) => "#" + esc(t)).join("  ")}</span>
               <div style="display:flex;gap:8px">
                 ${
-                  it.discuss_url && it.discuss_url !== it.url
+                  safeHttpUrl(it.discuss_url) && safeHttpUrl(it.discuss_url) !== safeHttpUrl(it.url)
                     ? `<a class="btn" style="padding:3px 9px;font-size:11px" href="${esc(
-                        it.discuss_url
-                      )}" target="_blank" rel="noopener">原帖评论区 ↗</a>`
+                        safeHttpUrl(it.discuss_url)
+                      )}" target="_blank" rel="noopener noreferrer">原帖评论区 ↗</a>`
                     : ""
                 }
-                <a class="btn" style="padding:3px 9px;font-size:11px" href="${esc(
-                  it.url
-                )}" target="_blank" rel="noopener">直达出处 ↗</a>
+                ${
+                  safeHttpUrl(it.url)
+                    ? `<a class="btn" style="padding:3px 9px;font-size:11px" href="${esc(
+                        safeHttpUrl(it.url)
+                      )}" target="_blank" rel="noopener noreferrer">直达出处 ↗</a>`
+                    : ""
+                }
               </div>
             </div>
           </article>
