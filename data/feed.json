@@ -1,21 +1,21 @@
 {
  "schema": 4,
- "week_label": "2026年第51周",
- "generated_at": "2026-12-20T04:03:19Z",
+ "week_label": "2026年第52周",
+ "generated_at": "2026-12-21T04:36:13Z",
  "model": "deepseek-flash",
  "api_pool": [
   {
    "slot": 1,
    "role": "主额度",
    "available": true,
-   "balance": "139.51",
+   "balance": "135.94",
    "currency": "CNY"
   },
   {
    "slot": 2,
    "role": "备用#1",
    "available": true,
-   "balance": "139.51",
+   "balance": "135.94",
    "currency": "CNY"
   }
  ],
@@ -31,7 +31,7 @@
    "prompt_recipe": "我已经用 markitdown 把这门课的 PPT 和实验指导书转成了 Markdown。请按「核心公式物理意义 → 常考题型推导步骤 → 实验容易踩坑的边界条件」帮我整理一份一页纸复习速查表。",
    "id": "427b02b60c67",
    "url": "https://github.com/microsoft/markitdown",
-   "stars": 202919,
+   "stars": 203177,
    "pushed_at": "2026-12-14T08:12:46Z"
   },
   {
@@ -45,8 +45,8 @@
    "prompt_recipe": "请把下面这段数学推导和实验分析转换成排版优雅的 Typst (.typ) 代码，包含带编号的公式块、三线表与中文宋体/黑体混排设置。",
    "id": "b12ae551d735",
    "url": "https://github.com/typst/typst",
-   "stars": 57972,
-   "pushed_at": "2026-12-14T07:08:54Z"
+   "stars": 57988,
+   "pushed_at": "2026-12-20T19:26:08Z"
   },
   {
    "repo": "Future-House/paper-qa",
@@ -59,7 +59,7 @@
    "prompt_recipe": "请阅读我上传的这几篇论文，用大白话回答：1) 它们各自解决的核心工程瓶颈是什么？2) 实验对比表格里的 baseline 在什么条件下会失效？请标出原文具体段落。",
    "id": "da4a2e829d6f",
    "url": "https://github.com/Future-House/paper-qa",
-   "stars": 9796,
+   "stars": 9802,
    "pushed_at": "2026-12-14T21:44:07Z"
   },
   {
@@ -73,7 +73,7 @@
    "prompt_recipe": "请调用 antialgorithm 技能设计我的创业产品落地页：拒绝廉价毛玻璃和千篇一律的 SaaS 三栏卡片，采用高对比度的纸质编辑部排版与真实的产品交互演示。",
    "id": "85ff85b90fd1",
    "url": "https://github.com/mankidev/antialgorithm",
-   "stars": 1920,
+   "stars": 2012,
    "pushed_at": "2026-12-18T09:12:38Z"
   },
   {
@@ -87,7 +87,7 @@
    "prompt_recipe": "这是我用 Crawl4AI 抓取的 3 家竞品用户评论与功能页。请帮我按「用户抱怨最多的高频痛点」「付费意愿最强的刚需功能」「我们可以切入的差异化卖点」输出一份一页纸创业调研表。",
    "id": "ed3a3d06f493",
    "url": "https://github.com/unclecode/crawl4ai",
-   "stars": 89198,
+   "stars": 89243,
    "pushed_at": "2026-12-18T15:13:49Z"
   },
   {
@@ -101,7 +101,7 @@
    "prompt_recipe": "使用 browser-use 自动打开目标网站，检索近一周热门新品榜单，提取前 20 名的标题、价格区间与核心卖点并汇总为 CSV 表格。",
    "id": "cf269aa52cfc",
    "url": "https://github.com/browser-use/browser-use",
-   "stars": 123938,
+   "stars": 124008,
    "pushed_at": "2026-12-16T19:51:26Z"
   },
   {
@@ -115,7 +115,7 @@
    "prompt_recipe": "这是我用 `yt-dlp --write-auto-sub --skip-download` 提取的视频字幕。请帮我剔除所有寒暄和废话，按时间轴列出核心观点、实操步骤和金句。",
    "id": "da2d50b9b965",
    "url": "https://github.com/yt-dlp/yt-dlp",
-   "stars": 216844,
+   "stars": 217115,
    "pushed_at": "2026-12-18T23:20:38Z"
   },
   {
@@ -129,8 +129,8 @@
    "prompt_recipe": "请扮演严苛的法务与生活管家，逐条审查我即将签署的这份租房/兼职合同：标出所有隐形扣款、押金退还陷阱与不对等违约责任，并给出修改话术。",
    "id": "66adfbbb1263",
    "url": "https://github.com/danielmiessler/fabric",
-   "stars": 44974,
-   "pushed_at": "2026-12-19T04:20:17Z"
+   "stars": 44996,
+   "pushed_at": "2026-12-21T04:15:04Z"
   },
   {
    "repo": "immich-app/immich",
@@ -143,8 +143,8 @@
    "prompt_recipe": "帮我整理相册里所有课堂板书与实验台照片的归档命名规则，按「课程名_日期_核心章节」自动生成整理脚本。",
    "id": "4a319257d2ec",
    "url": "https://github.com/immich-app/immich",
-   "stars": 122391,
-   "pushed_at": "2026-12-20T03:49:21Z"
+   "stars": 123105,
+   "pushed_at": "2026-12-21T04:13:19Z"
   },
   {
    "repo": "akfamily/akshare",
@@ -157,7 +157,7 @@
    "prompt_recipe": "我在学量化，已学完基础课、进阶课和高阶 Part 1（会 Pandas 数据清洗、MAD 去极值、行业市值中性化、ICIR 单因子检验与分层回测）。请用 akshare 拉取中证 1000 成分股数据，帮我实现一个换手率波动率因子的清洗、中性化与 5 分层回测脚本，注意严格规避未来函数。",
    "id": "7b7b4f4a8bcc",
    "url": "https://github.com/akfamily/akshare",
-   "stars": 23807,
+   "stars": 23827,
    "pushed_at": "2026-12-19T08:31:04Z"
   },
   {
@@ -185,49 +185,216 @@
    "prompt_recipe": "我已掌握 A 股多因子回测与 Level-2 逐笔订单流因子，但还没学 Part 2（另类事件驱动、行业轮动、CTA）和 Part 4（miniqmt 实盘与 TWAP/VWAP 拆单）。请从我懂的 Pandas 回测与订单流角度出发，用大白话和一段极简 Python 代码给我讲透：TWAP/VWAP 拆单在代码里到底是怎么根据逐笔成交量切片的？",
    "id": "196b2f38cfa1",
    "url": "https://github.com/vnpy/vnpy",
-   "stars": 46807,
-   "pushed_at": "2026-12-20T03:48:18Z"
+   "stars": 46812,
+   "pushed_at": "2026-12-20T07:55:28Z"
   }
  ],
  "briefing": {
-  "headline": "Anthropic收紧用途，开源代理与在线生成爆发",
+  "headline": "Anthropic 封锁科研惹众怒，社区开源替代品狂欢",
   "points": [
    {
-    "text": "Anthropic限制模型用途引发吐槽，科研用户被迫找替代。",
+    "text": "限制预训练与生物研究，引发程序员集体倒戈",
     "ids": [
-     "09739d761cc8"
+     "7f42db00e1af",
+     "09739d761cc8",
+     "568875f64ac9"
     ]
    },
    {
-    "text": "开源桌面代理与本地AI扎堆，语音操控电脑更简单。",
+    "text": "反击方式：新许可证、屏蔽爬虫、疯狂找开源代理",
     "ids": [
      "fabc7d36dd96",
      "b1ecb21aa1aa",
-     "e7d182341543",
-     "415ff5c3de67"
+     "2fcf17826711"
     ]
    },
    {
-    "text": "浏览器与在线Demo让图像视频音乐生成随手可玩。",
+    "text": "好玩的：老人 AI 圆桌、浏览器生成、可视化脑洞刷屏",
     "ids": [
-     "4bd03876d6b1",
-     "80b84c30682e",
-     "cef29c241b40"
-    ]
-   },
-   {
-    "text": "小模型、后训练与编码框架对比，省钱实测成主流。",
-    "ids": [
-     "b8e843efb5ec",
-     "2f6438c3bacd",
-     "2aa9fb3d389f",
-     "e7e0c29ee51d"
+     "4eb8194a7004",
+     "cef29c241b40",
+     "0cc3c9222010"
     ]
    }
   ],
-  "generated_at": "2026-12-20T04:03:19Z"
+  "generated_at": "2026-12-21T04:36:13Z"
  },
  "community": [
+  {
+   "id": "7f42db00e1af",
+   "source": "hn",
+   "source_label": "Hacker News",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "discuss_url": "https://news.ycombinator.com/item?id=50965083",
+   "published_at": "2026-12-19T14:06:24Z",
+   "points": 2876,
+   "points_label": null,
+   "comments": 941,
+   "playable": null,
+   "title_zh": "Anthropic 被指威胁科研自由",
+   "why": "一篇高赞檄文，讲清封锁模型研究为何让科研圈炸锅。",
+   "category": "talk",
+   "prompt": null,
+   "tags": [
+    "行业",
+    "争议"
+   ],
+   "fun": 4,
+   "rank": 0,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "568875f64ac9",
+   "source": "hn",
+   "source_label": "Hacker News",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "discuss_url": "https://news.ycombinator.com/item?id=50966598",
+   "published_at": "2026-12-19T16:14:51Z",
+   "points": 2091,
+   "points_label": null,
+   "comments": 505,
+   "playable": null,
+   "title_zh": "MIT+禁止 Claude 许可证",
+   "why": "一纸新许可证，让你的代码明确拒绝给 Claude 训练。",
+   "category": "tool",
+   "prompt": null,
+   "tags": [
+    "许可证",
+    "开源"
+   ],
+   "fun": 3,
+   "rank": 2,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "2fcf17826711",
+   "source": "v2ex",
+   "source_label": "V2EX · openai",
+   "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+   "url": "https://www.v2ex.com/t/1266158",
+   "discuss_url": "https://www.v2ex.com/t/1266158",
+   "published_at": "2026-12-21T01:14:12Z",
+   "points": null,
+   "points_label": null,
+   "comments": 51,
+   "playable": null,
+   "title_zh": "Skydive 真值这价吗",
+   "why": "老哥算完每周额度说只是噱头，入手前先看这波吐槽。",
+   "category": "talk",
+   "prompt": null,
+   "tags": [
+    "实测",
+    "订阅"
+   ],
+   "fun": 3,
+   "rank": 4,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "a2eacadbc815",
+   "source": "v2ex",
+   "source_label": "V2EX · openai",
+   "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+   "url": "https://www.v2ex.com/t/1266105",
+   "discuss_url": "https://www.v2ex.com/t/1266105",
+   "published_at": "2026-12-20T13:57:45Z",
+   "points": null,
+   "points_label": null,
+   "comments": 12,
+   "playable": null,
+   "title_zh": "Gemini 与 GPT 重写 RustDesk 对比",
+   "why": "同条件重写真实项目，Gemini 一次跑通，GPT 翻车。",
+   "category": "bench",
+   "prompt": null,
+   "tags": [
+    "实测",
+    "代码重写"
+   ],
+   "fun": 4,
+   "rank": 8,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "38900df43150",
+   "source": "hn",
+   "source_label": "Hacker News",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "discuss_url": "https://news.ycombinator.com/item?id=50980867",
+   "published_at": "2026-12-20T19:52:05Z",
+   "points": 572,
+   "points_label": null,
+   "comments": 171,
+   "playable": null,
+   "title_zh": "Gemini 聊天标题竟被围观",
+   "why": "有人拿到全网 Gemini 对话标题实时流，看隐私事故多离谱。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "隐私",
+    "安全"
+   ],
+   "fun": 4,
+   "rank": 14,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "090a5198b0ae",
+   "source": "hn",
+   "source_label": "Hacker News · Show HN",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "discuss_url": "https://news.ycombinator.com/item?id=50975131",
+   "published_at": "2026-12-20T09:50:06Z",
+   "points": 449,
+   "points_label": null,
+   "comments": 193,
+   "playable": null,
+   "title_zh": "Canvas 浏览器：兔洞式冲浪",
+   "why": "不开标签页，把网页铺在无限画布上，逛资料像拼图。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "浏览器",
+    "效率"
+   ],
+   "fun": 4,
+   "rank": 16,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "f3b4282a1f8b",
+   "source": "github",
+   "source_label": "GitHub 新仓库",
+   "title": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "discuss_url": "",
+   "published_at": "2026-12-16T14:46:24Z",
+   "points": 874,
+   "points_label": "stars",
+   "comments": null,
+   "playable": null,
+   "title_zh": "AI 订阅与 API 比价雷达",
+   "why": "聚合上千卡网报价，帮学生党找到最便宜的订阅渠道。",
+   "category": "tool",
+   "prompt": null,
+   "tags": [
+    "省钱",
+    "比价"
+   ],
+   "fun": 4,
+   "rank": 19,
+   "first_seen": "2026-12-21T04:36:13Z",
+   "week_label": "2026年第52周"
+  },
   {
    "id": "09739d761cc8",
    "source": "hn",
@@ -236,22 +403,22 @@
    "url": "https://news.ycombinator.com/item?id=50968353",
    "discuss_url": "https://news.ycombinator.com/item?id=50968353",
    "published_at": "2026-12-19T18:29:30Z",
-   "points": 1199,
+   "points": 1840,
    "points_label": null,
-   "comments": 397,
+   "comments": 547,
    "playable": null,
-   "title_zh": "Opus 5.5拒写生物代码",
-   "why": "生物医学代码会被模型直接拒绝，做科研的同学最好提前备好替代方案。",
+   "title_zh": "Opus 5.5 拒绝生物医学代码",
+   "why": "博士后哭诉模型见生物就装死，别把科研押在单一模型上。",
    "category": "talk",
    "prompt": null,
    "tags": [
-    "模型限制",
-    "科研"
+    "实测",
+    "限制"
    ],
    "fun": 4,
-   "rank": 0,
+   "rank": 1,
    "first_seen": "2026-12-20T04:03:19Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "0971d5d3f2a5",
@@ -279,29 +446,29 @@
    "week_label": "2026年第51周"
   },
   {
-   "id": "66f29b036726",
-   "source": "github",
-   "source_label": "GitHub 新仓库",
-   "title": "Bndrwe/bob",
-   "url": "https://github.com/Bndrwe/bob",
+   "id": "2f6438c3bacd",
+   "source": "hf_space",
+   "source_label": "Hugging Face Space",
+   "title": "Harness Leaderboard",
+   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
    "discuss_url": "",
-   "published_at": "2026-12-18T20:56:48Z",
-   "points": 1382,
-   "points_label": "stars",
+   "published_at": "2026-12-20T13:42:26Z",
+   "points": 952,
+   "points_label": "likes",
    "comments": null,
-   "playable": null,
-   "title_zh": "给代理用的1MB 3D建模工具",
-   "why": "给AI代理一个1MB单文件，就能做3D建模、打光和路径追踪。",
-   "category": "tool",
+   "playable": true,
+   "title_zh": "编码代理 Harness 排行榜",
+   "why": "同一模型换不同代理壳差别巨大，这个榜单帮你选壳。",
+   "category": "bench",
    "prompt": null,
    "tags": [
-    "3D建模",
-    "代理工具"
+    "评测",
+    "编码代理"
    ],
    "fun": 4,
-   "rank": 6,
+   "rank": 7,
    "first_seen": "2026-12-20T04:03:19Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "e7d182341543",
@@ -354,6 +521,31 @@
    "week_label": "2026年第51周"
   },
   {
+   "id": "cef29c241b40",
+   "source": "hf_space",
+   "source_label": "Hugging Face Space",
+   "title": "Diffusers.js",
+   "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+   "discuss_url": "",
+   "published_at": "2026-12-15T19:56:03Z",
+   "points": 40,
+   "points_label": "likes",
+   "comments": null,
+   "playable": true,
+   "title_zh": "Diffusers.js：浏览器里跑生成",
+   "why": "不装环境，用 WebGPU 在网页里直接生成图、视频和音乐。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "WebGPU",
+    "在线玩"
+   ],
+   "fun": 5,
+   "rank": 11,
+   "first_seen": "2026-12-20T04:03:19Z",
+   "week_label": "2026年第52周"
+  },
+  {
    "id": "89f1b5d72f94",
    "source": "hn",
    "source_label": "Hacker News",
@@ -361,22 +553,22 @@
    "url": "https://www.daniellitt.com/research-preview/",
    "discuss_url": "https://news.ycombinator.com/item?id=50972693",
    "published_at": "2026-12-20T02:16:33Z",
-   "points": 154,
+   "points": 387,
    "points_label": null,
-   "comments": 24,
+   "comments": 72,
    "playable": null,
-   "title_zh": "只会拒绝你的聊天机器人",
-   "why": "一个专门拒绝所有请求的聊天机器人，体验AI唱反调有多好笑。",
+   "title_zh": "Claudnt：什么都拒绝的机器人",
+   "why": "专门以拒绝为乐，用来吐槽 Claude 的审查特别解压。",
    "category": "play",
    "prompt": null,
    "tags": [
     "恶搞",
-    "聊天机器人"
+    "玩梗"
    ],
-   "fun": 4,
-   "rank": 12,
+   "fun": 5,
+   "rank": 13,
    "first_seen": "2026-12-20T04:03:19Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "4bd03876d6b1",
@@ -404,54 +596,29 @@
    "week_label": "2026年第51周"
   },
   {
-   "id": "cef29c241b40",
-   "source": "hf_space",
-   "source_label": "Hugging Face Space",
-   "title": "Diffusers.js",
-   "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+   "id": "66f29b036726",
+   "source": "github",
+   "source_label": "GitHub 新仓库",
+   "title": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
    "discuss_url": "",
-   "published_at": "2026-12-15T19:56:03Z",
-   "points": 39,
-   "points_label": "likes",
+   "published_at": "2026-12-18T20:56:48Z",
+   "points": 2480,
+   "points_label": "stars",
    "comments": null,
-   "playable": true,
-   "title_zh": "浏览器WebGPU生成图视频",
-   "why": "不装环境，在浏览器里用WebGPU生成图像、视频和音乐。",
-   "category": "play",
+   "playable": null,
+   "title_zh": "bob：1.15MB 的 3D 建模库",
+   "why": "单个小文件给 AI 代理做 3D 建模与路径追踪，零依赖。",
+   "category": "tool",
    "prompt": null,
    "tags": [
-    "WebGPU",
-    "浏览器生成"
-   ],
-   "fun": 5,
-   "rank": 15,
-   "first_seen": "2026-12-20T04:03:19Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "2f6438c3bacd",
-   "source": "hf_space",
-   "source_label": "Hugging Face Space",
-   "title": "Harness Leaderboard",
-   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-   "discuss_url": "",
-   "published_at": "2026-12-19T07:55:55Z",
-   "points": 925,
-   "points_label": "likes",
-   "comments": null,
-   "playable": true,
-   "title_zh": "编码代理框架排行榜",
-   "why": "同一模型换不同编码代理框架谁更强，一张榜单直接对比。",
-   "category": "bench",
-   "prompt": null,
-   "tags": [
-    "编码代理",
-    "排行榜"
+    "3D",
+    "AI 代理"
    ],
    "fun": 4,
    "rank": 17,
    "first_seen": "2026-12-20T04:03:19Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "e7e0c29ee51d",
@@ -536,22 +703,22 @@
    "url": "https://github.com/51bodila/all-uncensored-ai",
    "discuss_url": "",
    "published_at": "2026-12-10T16:25:28Z",
-   "points": 8159,
+   "points": 8273,
    "points_label": "stars",
    "comments": null,
    "playable": null,
-   "title_zh": "一件安装本地无审查AI",
-   "why": "一条命令在电脑或手机上装好本地无审查模型，断网也能自己聊。",
+   "title_zh": "一条命令装本地无审查模型",
+   "why": "自动检测你的电脑，挑最合适的模型装进 Ollama，离线免费。",
    "category": "tool",
    "prompt": null,
    "tags": [
-    "本地模型",
-    "一键部署"
+    "本地部署",
+    "命令行"
    ],
    "fun": 4,
-   "rank": 4,
+   "rank": 5,
    "first_seen": "2026-12-19T04:22:03Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "5fb7f105db37",
@@ -577,6 +744,31 @@
    "rank": 5,
    "first_seen": "2026-12-19T04:22:03Z",
    "week_label": "2026年第51周"
+  },
+  {
+   "id": "b8e843efb5ec",
+   "source": "hn",
+   "source_label": "Hacker News · Show HN",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "discuss_url": "https://news.ycombinator.com/item?id=50956530",
+   "published_at": "2026-12-18T19:57:18Z",
+   "points": 421,
+   "points_label": null,
+   "comments": 119,
+   "playable": null,
+   "title_zh": "RTX 3090 跑 95B 破百 tok/s",
+   "why": "单卡跑大 MoE 的实测与调优细节，想本地跑大模型的必看。",
+   "category": "bench",
+   "prompt": null,
+   "tags": [
+    "实测",
+    "推理加速"
+   ],
+   "fun": 4,
+   "rank": 6,
+   "first_seen": "2026-12-19T04:22:03Z",
+   "week_label": "2026年第52周"
   },
   {
    "id": "b7ec6400ecfb",
@@ -625,31 +817,6 @@
    ],
    "fun": 4,
    "rank": 15,
-   "first_seen": "2026-12-19T04:22:03Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "b8e843efb5ec",
-   "source": "hn",
-   "source_label": "Hacker News · Show HN",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "discuss_url": "https://news.ycombinator.com/item?id=50956530",
-   "published_at": "2026-12-18T19:57:18Z",
-   "points": 412,
-   "points_label": null,
-   "comments": 116,
-   "playable": null,
-   "title_zh": "单3090跑95B达107 tok/s",
-   "why": "单张RTX 3090跑95B MoE模型到107 tok/s，看本地部署能多猛。",
-   "category": "bench",
-   "prompt": null,
-   "tags": [
-    "本地推理",
-    "显卡"
-   ],
-   "fun": 4,
-   "rank": 16,
    "first_seen": "2026-12-19T04:22:03Z",
    "week_label": "2026年第51周"
   },
@@ -729,54 +896,29 @@
    "week_label": "2026年第51周"
   },
   {
-   "id": "0cc3c9222010",
-   "source": "simon",
-   "source_label": "Simon Willison",
-   "title": "UK mountains in the Grand Canyon",
-   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "id": "2aa9fb3d389f",
+   "source": "hf_space",
+   "source_label": "Hugging Face Space",
+   "title": "The Smol Training Playbook",
+   "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
    "discuss_url": "",
-   "published_at": "2026-12-17T22:32:19Z",
-   "points": null,
-   "points_label": null,
+   "published_at": "2026-12-16T10:31:19Z",
+   "points": 3486,
+   "points_label": "likes",
    "comments": null,
-   "playable": null,
-   "title_zh": "把英国山脉塞进大峡谷的可视化",
-   "why": "让模型算了算老家那座山丢进大峡谷会怎样，换算结果看着很治愈",
-   "category": "play",
+   "playable": true,
+   "title_zh": "Smol Training Playbook 秘籍",
+   "why": "HF 公开小模型训练全套经验，学训模型的免费教程。",
+   "category": "tool",
    "prompt": null,
    "tags": [
-    "可视化",
-    "地理"
+    "教程",
+    "训练"
    ],
-   "fun": 5,
-   "rank": 8,
+   "fun": 4,
+   "rank": 9,
    "first_seen": "2026-12-18T04:28:10Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "4eb8194a7004",
-   "source": "hn",
-   "source_label": "Hacker News · Show HN",
-   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50927560",
-   "published_at": "2026-12-16T23:02:25Z",
-   "points": 508,
-   "points_label": null,
-   "comments": 153,
-   "playable": null,
-   "title_zh": "80岁老人做的智慧游乐场",
-   "why": "和Alan Watts、铃木俊隆等虚拟智者围桌聊人生问题，意外有启发。",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "对话",
-    "人生智慧"
-   ],
-   "fun": 5,
-   "rank": 11,
-   "first_seen": "2026-12-18T04:28:10Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "5ccc467b4036",
@@ -804,6 +946,56 @@
    "week_label": "2026年第51周"
   },
   {
+   "id": "4eb8194a7004",
+   "source": "hn",
+   "source_label": "Hacker News · Show HN",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "discuss_url": "https://news.ycombinator.com/item?id=50927560",
+   "published_at": "2026-12-16T23:02:25Z",
+   "points": 510,
+   "points_label": null,
+   "comments": 155,
+   "playable": null,
+   "title_zh": "80 岁老人做的 AI 智慧圆桌",
+   "why": "请老子、铃木俊隆等围桌答你的困惑，竟意外戳心。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "AI 应用",
+    "脑洞"
+   ],
+   "fun": 5,
+   "rank": 12,
+   "first_seen": "2026-12-18T04:28:10Z",
+   "week_label": "2026年第52周"
+  },
+  {
+   "id": "0cc3c9222010",
+   "source": "simon",
+   "source_label": "Simon Willison",
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "discuss_url": "",
+   "published_at": "2026-12-17T22:32:19Z",
+   "points": null,
+   "points_label": null,
+   "comments": null,
+   "playable": null,
+   "title_zh": "把英国山脉塞进大峡谷",
+   "why": "用 AI 算出家乡山脉能不能装进大峡谷缺口，还画了图。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "可视化",
+    "脑洞"
+   ],
+   "fun": 5,
+   "rank": 15,
+   "first_seen": "2026-12-18T04:28:10Z",
+   "week_label": "2026年第52周"
+  },
+  {
    "id": "05eaae44315b",
    "source": "v2ex",
    "source_label": "V2EX · openai",
@@ -825,31 +1017,6 @@
    ],
    "fun": 4,
    "rank": 16,
-   "first_seen": "2026-12-18T04:28:10Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "2aa9fb3d389f",
-   "source": "hf_space",
-   "source_label": "Hugging Face Space",
-   "title": "The Smol Training Playbook",
-   "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-   "discuss_url": "",
-   "published_at": "2026-12-16T10:31:19Z",
-   "points": 3482,
-   "points_label": "likes",
-   "comments": null,
-   "playable": true,
-   "title_zh": "训小模型的全套秘诀公开",
-   "why": "HuggingFace公开训小模型的全套秘诀，想自己训模型可以照着抄。",
-   "category": "bench",
-   "prompt": null,
-   "tags": [
-    "模型训练",
-    "教程"
-   ],
-   "fun": 4,
-   "rank": 18,
    "first_seen": "2026-12-18T04:28:10Z",
    "week_label": "2026年第51周"
   },
@@ -929,31 +1096,6 @@
    "week_label": "2026年第51周"
   },
   {
-   "id": "415ff5c3de67",
-   "source": "github",
-   "source_label": "GitHub 新仓库",
-   "title": "HyunSeob/droidpod",
-   "url": "https://github.com/HyunSeob/droidpod",
-   "discuss_url": "",
-   "published_at": "2026-12-10T03:10:12Z",
-   "points": 597,
-   "points_label": "stars",
-   "comments": null,
-   "playable": null,
-   "title_zh": "旧安卓变AI代理远程工具",
-   "why": "一台旧安卓装个APK，就能变成AI代理的远程手机工具。",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "旧手机",
-    "MCP"
-   ],
-   "fun": 4,
-   "rank": 9,
-   "first_seen": "2026-12-17T05:00:45Z",
-   "week_label": "2026年第51周"
-  },
-  {
    "id": "0345c864d45b",
    "source": "hn",
    "source_label": "Hacker News",
@@ -1027,6 +1169,31 @@
    "rank": 17,
    "first_seen": "2026-12-17T05:00:45Z",
    "week_label": "2026年第51周"
+  },
+  {
+   "id": "415ff5c3de67",
+   "source": "github",
+   "source_label": "GitHub 新仓库",
+   "title": "HyunSeob/droidpod",
+   "url": "https://github.com/HyunSeob/droidpod",
+   "discuss_url": "",
+   "published_at": "2026-12-10T03:10:12Z",
+   "points": 646,
+   "points_label": "stars",
+   "comments": null,
+   "playable": null,
+   "title_zh": "droidpod：旧安卓变代理服务器",
+   "why": "一个 APK 把闲置手机变成 MCP 服务，让 AI 真能操作手机。",
+   "category": "tool",
+   "prompt": null,
+   "tags": [
+    "安卓",
+    "MCP"
+   ],
+   "fun": 5,
+   "rank": 18,
+   "first_seen": "2026-12-17T05:00:45Z",
+   "week_label": "2026年第52周"
   },
   {
    "id": "bc9e2a51c934",
@@ -1111,22 +1278,22 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "discuss_url": "",
    "published_at": "2026-12-15T00:03:35Z",
-   "points": 34127,
+   "points": 36605,
    "points_label": "stars",
    "comments": null,
    "playable": null,
-   "title_zh": "免费开源的Skydive替代",
-   "why": "说句话就能让它点屏幕，免费开源给电脑加个任意模型的语音代理。",
+   "title_zh": "freefall：语音加屏幕桌面代理",
+   "why": "说一句话它替你点屏幕，支持任意模型，免费替代 Skydive。",
    "category": "tool",
    "prompt": null,
    "tags": [
     "桌面代理",
     "开源"
    ],
-   "fun": 4,
+   "fun": 5,
    "rank": 3,
    "first_seen": "2026-12-16T11:18:58Z",
-   "week_label": "2026年第51周"
+   "week_label": "2026年第52周"
   },
   {
    "id": "70b1010146ef",
@@ -1229,6 +1396,31 @@
    "week_label": "2026年第51周"
   },
   {
+   "id": "f82882a718c8",
+   "source": "hf_space",
+   "source_label": "Hugging Face Space",
+   "title": "Wan2.2 14B Fast",
+   "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+   "discuss_url": "",
+   "published_at": "2026-08-25T20:31:17Z",
+   "points": 4038,
+   "points_label": "likes",
+   "comments": null,
+   "playable": true,
+   "title_zh": "Wan2.2 图生视频极速版",
+   "why": "传张图加句话就出视频，免费在线试玩，速度还快。",
+   "category": "play",
+   "prompt": null,
+   "tags": [
+    "视频生成",
+    "在线玩"
+   ],
+   "fun": 5,
+   "rank": 10,
+   "first_seen": "2026-12-16T11:18:58Z",
+   "week_label": "2026年第52周"
+  },
+  {
    "id": "49836878ac79",
    "source": "hn",
    "source_label": "Hacker News",
@@ -1250,31 +1442,6 @@
    ],
    "fun": 4,
    "rank": 15,
-   "first_seen": "2026-12-16T11:18:58Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "f82882a718c8",
-   "source": "hf_space",
-   "source_label": "Hugging Face Space",
-   "title": "Wan2.2 14B Fast",
-   "url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
-   "discuss_url": "",
-   "published_at": "2026-08-25T20:31:17Z",
-   "points": 4038,
-   "points_label": "likes",
-   "comments": null,
-   "playable": true,
-   "title_zh": "Wan2.2 图生视频更快的版本",
-   "why": "传张图配一句话就能生成视频，在线免费试玩。",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "图生视频",
-    "在线Demo"
-   ],
-   "fun": 5,
-   "rank": 16,
    "first_seen": "2026-12-16T11:18:58Z",
    "week_label": "2026年第51周"
   },
@@ -1552,181 +1719,6 @@
    "rank": 1,
    "first_seen": "2026-12-13T01:29:34Z",
    "week_label": "2026年第51周"
-  },
-  {
-   "id": "7e9debd6cc4a",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "url": "https://github.com/McFredward/TableTop-Beamer",
-   "discuss_url": "https://news.ycombinator.com/item?id=50867196",
-   "published_at": "2026-12-12T17:02:50Z",
-   "points": 408,
-   "points_label": null,
-   "comments": 86,
-   "playable": null,
-   "title_zh": "桌游桌投影：棋盘上会长出特效",
-   "why": "把画面投到桌面上，棋子底下长出光效雾气，看视频就够爽",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "桌游",
-    "投影"
-   ],
-   "fun": 5,
-   "rank": 3,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "c21fc0d92fc8",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-   "url": "https://github.com/dadanobel/ptolemy",
-   "discuss_url": "https://news.ycombinator.com/item?id=50866006",
-   "published_at": "2026-12-12T14:46:13Z",
-   "points": 119,
-   "points_label": null,
-   "comments": 38,
-   "playable": null,
-   "title_zh": "在 Apple 芯片上跑 3D 加速的 Mac OS 9",
-   "why": "老 Mac 系统在 M 系列上带 3D 加速跑起来，怀旧党直接冲",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "模拟器",
-    "怀旧"
-   ],
-   "fun": 4,
-   "rank": 7,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "6b81dbb7dd2b",
-   "source": "hn",
-   "source_label": "Hacker News",
-   "title": "Crush v1.0",
-   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-   "discuss_url": "https://news.ycombinator.com/item?id=50856699",
-   "published_at": "2026-12-11T18:05:42Z",
-   "points": 260,
-   "points_label": null,
-   "comments": 162,
-   "playable": null,
-   "title_zh": "终端里的 AI 编程新工具 Crush",
-   "why": "一行命令在终端调起 AI 改代码，极客风又省事。",
-   "category": "tool",
-   "prompt": null,
-   "tags": [
-    "终端",
-    "编程"
-   ],
-   "fun": 4,
-   "rank": 7,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第50周"
-  },
-  {
-   "id": "e91e6ea4b6e8",
-   "source": "hn",
-   "source_label": "Hacker News · Show HN",
-   "title": "Show HN: I built a retro game console for my kids",
-   "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-   "discuss_url": "https://news.ycombinator.com/item?id=50838363",
-   "published_at": "2026-12-10T14:04:33Z",
-   "points": 414,
-   "points_label": null,
-   "comments": 114,
-   "playable": null,
-   "title_zh": "他给娃做了台可刷 NFC 卡的复古游戏机",
-   "why": "把 NFC 卡当「登录钥匙」往机器上一放就换游戏，作者第一次 3D 打印就做成了。",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "硬件",
-    "手作"
-   ],
-   "fun": 5,
-   "rank": 8,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "80b84c30682e",
-   "source": "hf_space",
-   "source_label": "Hugging Face Space",
-   "title": "ACE Music V1 Flash",
-   "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
-   "discuss_url": "",
-   "published_at": "2026-12-12T05:06:09Z",
-   "points": 118,
-   "points_label": "likes",
-   "comments": null,
-   "playable": true,
-   "title_zh": "输入歌词生成完整歌曲",
-   "why": "写段描述和歌词，直接流式生成一首完整歌曲。",
-   "category": "play",
-   "prompt": null,
-   "tags": [
-    "音乐生成",
-    "在线试玩"
-   ],
-   "fun": 4,
-   "rank": 14,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第51周"
-  },
-  {
-   "id": "552aa97acde6",
-   "source": "hn",
-   "source_label": "Hacker News · Show HN",
-   "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-   "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-   "discuss_url": "https://news.ycombinator.com/item?id=50863119",
-   "published_at": "2026-12-12T06:23:05Z",
-   "points": 71,
-   "points_label": null,
-   "comments": 37,
-   "playable": null,
-   "title_zh": "旧 iPad 改成常亮墙上仪表盘",
-   "why": "2013 年的老 iPad 跑个轻量网页，秒变家里常亮信息看板。",
-   "category": "tool",
-   "prompt": null,
-   "tags": [
-    "旧设备",
-    "家庭"
-   ],
-   "fun": 3,
-   "rank": 14,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第50周"
-  },
-  {
-   "id": "3dace8c66d3d",
-   "source": "github",
-   "source_label": "GitHub 新仓库",
-   "title": "aporiafox/AI-Xue",
-   "url": "https://github.com/aporiafox/AI-Xue",
-   "discuss_url": "",
-   "published_at": "2026-12-04T04:57:01Z",
-   "points": 942,
-   "points_label": "stars",
-   "comments": null,
-   "playable": null,
-   "title_zh": "《AI 学》：免费开源的高中 AI 数学教材",
-   "why": "从数学基础讲到大模型，有中文版还配交互实验，学生自学很顺手。",
-   "category": "tool",
-   "prompt": null,
-   "tags": [
-    "教材",
-    "数学"
-   ],
-   "fun": 4,
-   "rank": 16,
-   "first_seen": "2026-12-13T01:29:34Z",
-   "week_label": "2026年第51周"
   }
  ],
  "official": [
@@ -1741,7 +1733,7 @@
    "importance": 2,
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "published_at": "2026-12-18T16:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "ddaf58aca708",
@@ -1749,8 +1741,8 @@
    "region": "US",
    "kind": "post",
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "title_zh": "OpenAI 量化人类对智能体的监督",
-   "summary_zh": "公开衡量研究者能否识别 Codex 实验决策的方法，助监督 AI 研究。",
+   "title_zh": "OpenAI 测量 AI 研究中的真人监督",
+   "summary_zh": "量化 Codex 做实验决策时研究员识别程度，帮助评估自动化科研的可控性。",
    "importance": 2,
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "published_at": "2026-12-18T11:30:00Z",
@@ -1762,8 +1754,8 @@
    "region": "US",
    "kind": "post",
    "title": "How we built Intelligent UI in ChatGPT",
-   "title_zh": "ChatGPT 智能 UI 的构建方式",
-   "summary_zh": "公开响应格式与渲染架构，帮开发者理解如何做出动态交互界面。",
+   "title_zh": "ChatGPT 智能 UI 架构解析",
+   "summary_zh": "公开新响应格式与服务端编译器，开发者可了解如何接入原生交互界面。",
    "importance": 2,
    "url": "https://openai.com/index/how-we-built-intelligent-ui",
    "published_at": "2026-12-18T08:00:00Z",
@@ -1775,8 +1767,8 @@
    "region": "US",
    "kind": "post",
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "title_zh": "GPT-Live-1.2 推出全双工视频",
-   "summary_zh": "ChatGPT 与 API 可边看视频边实时听答，适合实时视觉交互场景。",
+   "title_zh": "GPT-Live-1.2 上线全双工视频",
+   "summary_zh": "ChatGPT 与 API 可边看视频边实时对话，开发者能做出实时视觉语音应用。",
    "importance": 3,
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "published_at": "2026-12-18T08:00:00Z",
@@ -1793,7 +1785,7 @@
    "importance": 2,
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "published_at": "2026-12-18T00:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "c08f1337264c",
@@ -1806,7 +1798,7 @@
    "importance": 2,
    "url": "https://openai.com/business/customer-stories/qodo",
    "published_at": "2026-12-18T00:00:00Z",
-   "first_seen": "2026-12-19T04:22:03Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "149736e01946",
@@ -1814,8 +1806,8 @@
    "region": "US",
    "kind": "post",
    "title": "Market beyond your means",
-   "title_zh": "ChatGPT 营销插件上线",
-   "summary_zh": "把客户调研直接变成营销简报、品牌邮件、广告和视频。",
+   "title_zh": "ChatGPT 推出营销插件",
+   "summary_zh": "把客户调研转成活动简报、文案、广告和视频，营销人员少做重复劳动。",
    "importance": 2,
    "url": "https://openai.com/index/market-beyond-your-means",
    "published_at": "2026-12-18T00:00:00Z",
@@ -1827,12 +1819,12 @@
    "region": "US",
    "kind": "post",
    "title": "From better models to faster inference with Etched",
-   "title_zh": null,
-   "summary_zh": null,
+   "title_zh": "OpenAI 模型在 Etched 芯片提速推理",
+   "summary_zh": "28 小时优化出内核达 97% 性能上限，预示推理成本有望进一步下降。",
    "importance": 2,
    "url": "https://openai.com/index/faster-inference-with-etched",
    "published_at": "2026-12-18T00:00:00Z",
-   "first_seen": "2026-12-19T04:22:03Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "4aadaedbd178",
@@ -1840,8 +1832,8 @@
    "region": "US",
    "kind": "post",
    "title": "Expanding our safeguards on AI research",
-   "title_zh": "Anthropic 放缓 AI 自我加速研发",
-   "summary_zh": "将阻止下一代 Opus 的预训练研究并放慢 Claude 研发提升速度。",
+   "title_zh": "Anthropic 收紧前沿模型研发限制",
+   "summary_zh": "将阻止下一代 Opus 上的预训练研究并放慢 Claude 的研发能力提升。",
    "importance": 2,
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "published_at": "2026-12-18T00:00:00Z",
@@ -1858,7 +1850,7 @@
    "importance": 2,
    "url": "https://openai.com/index/global-post-election-report",
    "published_at": "2026-12-17T17:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "fddcf68d54ef",
@@ -1866,8 +1858,8 @@
    "region": "US",
    "kind": "post",
    "title": "Introducing EmbeddingGemma for Biomedicine",
-   "title_zh": "EmbeddingGemma 生物医学版发布",
-   "summary_zh": "支持文本、图像与单细胞数据的私有化多模态检索与分类。",
+   "title_zh": "Google 推出生物医学版 EmbeddingGemma",
+   "summary_zh": "可对文本、图像与单细胞数据做私有化多模态检索分类，助力生物医学研发。",
    "importance": 2,
    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
    "published_at": "2026-12-17T17:00:00Z",
@@ -1879,12 +1871,12 @@
    "region": "US",
    "kind": "post",
    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "title_zh": null,
-   "summary_zh": null,
+   "title_zh": "Google 财经 App 登陆 iOS",
+   "summary_zh": "实时行情加 AI 即时解读，普通投资者可追踪组合并快速看懂异动。",
    "importance": 2,
    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
    "published_at": "2026-12-17T17:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "6d956e4e30c0",
@@ -1897,7 +1889,7 @@
    "importance": 2,
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "published_at": "2026-12-17T14:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "66ca7f61c3f7",
@@ -1906,9 +1898,9 @@
    "kind": "release",
    "title": "Qwen4-35B-A3B-DSpine2-b8",
    "title_zh": "腾讯混元 开源发布 Qwen4-35B-A3B-DSpine2-b8 模型权重",
-   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · text-generation · 下载 1897）。",
+   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · text-generation · 下载 3696）。",
    "importance": 2,
-   "likes": 22,
+   "likes": 26,
    "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8",
    "published_at": "2026-12-17T11:44:28Z",
    "first_seen": "2026-12-20T04:03:19Z"
@@ -1924,7 +1916,7 @@
    "importance": 2,
    "url": "https://openai.com/business/customer-stories/perfectted",
    "published_at": "2026-12-17T00:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "5fb7f105db37",
@@ -1932,9 +1924,9 @@
    "region": "US",
    "kind": "post",
    "title": "Introducing Claude Conjectures",
-   "title_zh": "Claude Conjectures 开放科学发现目录",
-   "summary_zh": "用 Claude 从公开数据挖出数十万生物候选发现，开放目录并设资助。",
-   "importance": 3,
+   "title_zh": "Anthropic 发布 Claude 科学发现目录",
+   "summary_zh": "公开数万条生物候选发现并最高出资 1 亿美元资助，供科学家验证。",
+   "importance": 2,
    "url": "https://www.anthropic.com/conjectures",
    "published_at": "2026-12-17T00:00:00Z",
    "first_seen": "2026-12-18T04:28:10Z"
@@ -1945,8 +1937,8 @@
    "region": "US",
    "kind": "post",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "title_zh": "Gemini Live 1 与 Duplex 1 发布",
-   "summary_zh": "提升自然对话能力，语音交互更接近真人实时对话体验。",
+   "title_zh": "Gemini Live 1 与双工版提升自然对话",
+   "summary_zh": "新一代实时语音模型让对话更接近自然交流，延迟与停顿更少。",
    "importance": 3,
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "published_at": "2026-12-16T20:03:38Z",
@@ -1963,7 +1955,7 @@
    "importance": 2,
    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
    "published_at": "2026-12-16T16:00:35Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "a08770f47ef2",
@@ -1971,8 +1963,8 @@
    "region": "US",
    "kind": "post",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "title_zh": "Gemini Titanium 强化网络安全防御",
-   "summary_zh": "前沿网络安全模型，宣称达最先进水平，供安全团队防御使用。",
+   "title_zh": "Google 发布网络安全模型 Gemini Titanium",
+   "summary_zh": "面向网络防御的前沿安全模型，可帮安全团队更快识别与应对威胁。",
    "importance": 3,
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "published_at": "2026-12-16T16:00:00Z",
@@ -1985,9 +1977,9 @@
    "kind": "release",
    "title": "NemoChonk-Nano-95B-A7B-Preview",
    "title_zh": "Mistral 开源发布 NemoChonk-Nano-95B-A7B-Preview 模型权重",
-   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · image-text-to-text · 下载 15516）。",
+   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · image-text-to-text · 下载 20465）。",
    "importance": 2,
-   "likes": 1795,
+   "likes": 2030,
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "published_at": "2026-12-16T13:29:19Z",
    "first_seen": "2026-12-18T04:28:10Z"
@@ -1999,9 +1991,9 @@
    "kind": "release",
    "title": "NemoChonk-Flash-422B-A24B-Preview",
    "title_zh": "Mistral 开源发布 NemoChonk-Flash-422B-A24B-Preview 模型权重",
-   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · image-text-to-text · 下载 4434）。",
+   "summary_zh": "可直接下载部署的官方新模型权重（Hugging Face 新模型 · image-text-to-text · 下载 5548）。",
    "importance": 2,
-   "likes": 665,
+   "likes": 757,
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "published_at": "2026-12-16T13:27:53Z",
    "first_seen": "2026-12-19T04:22:03Z"
@@ -2017,7 +2009,7 @@
    "importance": 2,
    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
    "published_at": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "e221b2fc995f",
@@ -2030,7 +2022,7 @@
    "importance": 2,
    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
    "published_at": "2026-12-16T00:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "d6475d506b09",
@@ -2039,7 +2031,7 @@
    "kind": "post",
    "title": "Advancing the Model Hardware Standard with Arm",
    "title_zh": "Anthropic 与 Arm 扩展硬件标准",
-   "summary_zh": "Model Hardware Standard 扩容，AI 代理可操控更多物理设备。",
+   "summary_zh": "让 AI 智能体能操作更多物理设备，为机器人等硬件接入铺路。",
    "importance": 2,
    "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2051,8 +2043,8 @@
    "region": "US",
    "kind": "post",
    "title": "Lyria 4: Evolving music generation into co-production",
-   "title_zh": "Lyria 4 把音乐生成变成共创",
-   "summary_zh": "音乐生成模型升级为协作共创工具，方便音乐人参与创作。",
+   "title_zh": "Lyria 4 把音乐生成变成共同制作",
+   "summary_zh": "音乐生成转向协作式共创，创作者可更可控地打磨作品而非一次成型。",
    "importance": 3,
    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "published_at": "2026-12-15T18:01:30Z",
@@ -2064,12 +2056,12 @@
    "region": "US",
    "kind": "post",
    "title": "Dynamic Weird Machine Programming",
-   "title_zh": null,
-   "summary_zh": null,
+   "title_zh": "GPT-6 Cyber 重估 NGINX 漏洞",
+   "summary_zh": "用动态怪异机编程评估 HTTP/2 漏洞，部分缺陷比预想更易被可靠利用。",
    "importance": 2,
    "url": "https://openai.com/index/dynamic-weird-machine-programming",
    "published_at": "2026-12-15T18:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "45b73411fa91",
@@ -2082,7 +2074,7 @@
    "importance": 2,
    "url": "https://openai.com/index/the-judgement-bubble",
    "published_at": "2026-12-15T18:00:00Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "ea001097a718",
@@ -2090,8 +2082,8 @@
    "region": "US",
    "kind": "post",
    "title": "A more helpful creative agent in Google Flow",
-   "title_zh": "Google Flow 创意代理进入预览",
-   "summary_zh": "可把一个想法生成完整多镜头视频，创作在一个工作区完成。",
+   "title_zh": "Google Flow 上线创作智能体预览",
+   "summary_zh": "在单一工作台把创意简报转成多镜头成品视频，创作者可少换工具。",
    "importance": 2,
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
    "published_at": "2026-12-15T18:00:00Z",
@@ -2108,7 +2100,7 @@
    "importance": 2,
    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
    "published_at": "2026-12-15T17:53:30Z",
-   "first_seen": "2026-12-20T04:03:19Z"
+   "first_seen": "2026-12-21T04:36:13Z"
   },
   {
    "id": "d2f1bcf3c7a3",
@@ -2116,8 +2108,8 @@
    "region": "US",
    "kind": "post",
    "title": "How Gemini 4 is helping scientists accelerate their research",
-   "title_zh": "Gemini 4 加速科学家研究",
-   "summary_zh": "在量子物理、蛋白生物学与科学模拟中帮科学家加快发现。",
+   "title_zh": "Gemini 4 加速量子物理与蛋白研究",
+   "summary_zh": "Gemini 4 与 Google Antigravity 帮科研者在物理、蛋白生物与仿真提速。",
    "importance": 2,
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "published_at": "2026-12-15T17:30:00Z",
@@ -2128,86 +2120,86 @@
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "likes": 4108,
-   "downloads": 110420,
+   "likes": 4357,
+   "downloads": 121760,
    "task": "image-text-to-text"
   },
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "likes": 1795,
-   "downloads": 15516,
+   "likes": 2030,
+   "downloads": 20465,
    "task": "image-text-to-text"
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "likes": 10768,
-   "downloads": 423983,
+   "likes": 10947,
+   "downloads": 439362,
    "task": "image-text-to-text"
   },
   {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-   "likes": 835,
-   "downloads": 4645,
+   "likes": 1122,
+   "downloads": 14907,
    "task": "image-text-to-text"
   },
   {
    "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "likes": 665,
-   "downloads": 4434,
-   "task": "image-text-to-text"
-  },
-  {
-   "id": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-   "likes": 1228,
-   "downloads": 10868,
-   "task": "text-to-audio"
-  },
-  {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-   "likes": 4410,
-   "downloads": 37639329,
-   "task": "image-text-to-text"
-  },
-  {
-   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "likes": 4385,
-   "downloads": 15230957,
+   "likes": 757,
+   "downloads": 5548,
    "task": "image-text-to-text"
   },
   {
    "id": "apple/FLiTo",
    "url": "https://huggingface.co/apple/FLiTo",
-   "likes": 549,
+   "likes": 654,
    "downloads": 0,
    "task": "image-to-3d"
   },
   {
    "id": "LoyalAI/loyal-6gb",
    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-   "likes": 575,
-   "downloads": 219511,
+   "likes": 649,
+   "downloads": 265439,
    "task": "text-generation"
   },
   {
-   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "likes": 2515,
-   "downloads": 6040017,
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "likes": 4514,
+   "downloads": 15903735,
    "task": "image-text-to-text"
   },
   {
-   "id": "Lightricks/LTX-2.5",
-   "url": "https://huggingface.co/Lightricks/LTX-2.5",
-   "likes": 16377,
-   "downloads": 3407951,
-   "task": "image-to-video"
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "likes": 4479,
+   "downloads": 38873202,
+   "task": "image-text-to-text"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "likes": 1287,
+   "downloads": 11706,
+   "task": "text-to-audio"
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "likes": 492,
+   "downloads": 4868,
+   "task": "text-generation"
+  },
+  {
+   "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "likes": 495,
+   "downloads": 950703,
+   "task": "image-text-to-text"
   }
  ],
  "sources": [
@@ -2226,13 +2218,13 @@
   {
    "name": "Simon Willison",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": null
   },
   {
    "name": "Lobsters",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": null
   },
   {
@@ -2250,7 +2242,7 @@
   {
    "name": "V2EX",
    "ok": true,
-   "count": 13,
+   "count": 17,
    "error": null
   },
   {
